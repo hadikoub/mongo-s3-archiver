@@ -1,6 +1,14 @@
 # mongo-s3-archiver
- 
-Backup utility for MongoDB. Compatible with Azure, Amazon Web Services and Google Cloud Platform.
+
+`mongo-s3-archiver` is an automation-friendly wrapper around `mongodump` that lets you:
+
+- Export massive MongoDB collections (millions of docs) with server-side filtering (`--query`, `--db`, `--collection`).
+- Stream results into Gzip archives or folder dumps, then push them to AWS S3, Azure Blob Storage, or Google Cloud Storage through a single CLI.
+- Purge the backed-up documents in controllable batches to keep your live cluster lean.
+- Run unattended via Docker, cron, or CI/CD (GitHub workflow/publish pipeline included).
+- Integrate with notification channels (email, Telegram) to track every backup.
+
+It is a fork of `exesse/mongodump-s3` focused on reliability for long-running archival jobs, modern CI workflows, and safer defaults for production data.
 
 > **About this fork**  
 > This repository is a maintained fork of [exesse/mongodump-s3](https://github.com/exesse/mongodump-s3) by Vladislav I. Kulbatski.  
