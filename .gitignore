@@ -1,0 +1,51 @@
+# Virtual environments & tooling
+venv/
+.venv/
+.env
+.env.*
+.python-version
+.pytype/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Python cache / packaging
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-wheel-metadata/
+.pytest_cache/
+.tox/
+.nox/
+.ruff_cache/
+.hypothesis/
+*.manifest
+*.spec
+
+# Local data / dumps
+dump/
+dump-*/
+*.gz
+*.archive
+*.bson
+
+# Coverage / test outputs
+.coverage
+coverage.xml
+
+# Docker / compose overrides
+*.local.yml
+docker-compose.override.yml
+
+# OS / misc
+.DS_Store
+Thumbs.db
